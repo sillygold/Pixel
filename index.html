@@ -688,6 +688,132 @@
       text-decoration: underline;
     }
 
+    .footer-links {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 16px;
+      padding-bottom: 12px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ECEFF4;
+      font-size: 0.83rem;
+      color: var(--ink-secondary);
+    }
+
+    .footer-links a {
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Games Showcase (Extensible for future titles) */
+    .games-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .game-card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .game-card-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 1px solid rgba(18, 22, 31, 0.08);
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+
+    .game-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .game-card-head h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .game-card-desc {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+    }
+
+    .game-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .game-pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .game-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .upcoming-card {
+      background: var(--bg-subtle);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .upcoming-card h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .upcoming-card p {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
     /* Responsive: Tablet / Medium Pane */
     @media (max-width: 900px) {
       .focus-grid {
@@ -718,9 +844,15 @@
         max-width: 240px;
       }
 
+      .games-grid,
       .principles-grid,
       .business-grid {
         grid-template-columns: 1fr;
+      }
+
+      .game-card-top {
+        flex-direction: column;
+        gap: 12px;
       }
 
       .principle-item {
@@ -738,7 +870,7 @@
       }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 520px) {
       .nav-link {
         display: none;
       }
@@ -783,9 +915,10 @@
         <span>Pixel<span class="brand-accent">nut</span></span>
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="#games" class="nav-link">게임</a>
         <a href="#focus" class="nav-link">주요 분야</a>
-        <a href="#principles" class="nav-link">개발 원칙</a>
         <a href="#business" class="nav-link">사업자 정보</a>
+        <a href="./support.html" class="nav-link">고객 지원</a>
         <a href="#contact" class="nav-cta">문의하기</a>
       </nav>
     </div>
@@ -877,6 +1010,62 @@
       </div>
     </section>
 
+    <!-- Games Showcase -->
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="eyebrow">Games</span>
+            <h2>출시 및 준비 중인 게임</h2>
+          </div>
+          <p>픽셀너트가 직접 기획·개발하는 게임의 공식 소개와 게임별 개인정보처리방침을 확인하실 수 있습니다.</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card">
+            <div class="game-card-top">
+              <img class="game-card-icon" src="./assets/seesaw-grid-icon.png" alt="시소 그리드 앱 아이콘" width="72" height="72">
+              <div style="min-width: 0;">
+                <div class="game-card-head">
+                  <h3>시소 그리드 (Seesaw Grid)</h3>
+                  <span class="focus-tag">Android 퍼즐</span>
+                </div>
+                <p class="game-card-desc">
+                  5×5 보드에 숫자를 놓아 합이 10이 되는 줄을 지우고 시소의 균형을 지키는 숫자 퍼즐 게임입니다.
+                  4가지 모드와 200개 스테이지를 오프라인에서도 무료로 즐길 수 있습니다.
+                </p>
+                <div class="game-meta-row">
+                  <span class="game-pill">무료 · 인앱결제 없음</span>
+                  <span class="game-pill">오프라인 지원</span>
+                  <span class="game-pill">game.seesaw.grid</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="game-card-actions">
+              <a href="./games/seesaw-grid/" class="btn-primary">게임 소개 보기</a>
+              <a href="./games/seesaw-grid/privacy.html" class="btn-secondary">개인정보처리방침</a>
+              <a href="./support.html" class="btn-secondary">고객 지원</a>
+            </div>
+          </article>
+
+          <aside class="upcoming-card">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 6px;">Upcoming Titles</span>
+              <h3>다음 게임도 준비 중입니다</h3>
+              <p>
+                블록피아, 마인헌터, 사과팡팡 등 픽셀너트의 신규 게임들도 정식 출시 일정에 맞춰
+                게임별 소개 페이지와 고정 개인정보처리방침 URL이 순차적으로 공개됩니다.
+              </p>
+            </div>
+            <div>
+              <a href="./privacy-policy.html" class="btn-secondary" style="width: 100%;">개인정보처리방침 목록 보기</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- Principles -->
     <section id="principles" class="section">
       <div class="container">
@@ -955,7 +1144,7 @@
           <div id="contact" class="contact-card">
             <div>
               <h3>협업 및 고객지원 문의</h3>
-              <p>서비스 이용 문의, 제휴 및 기타 안내가 필요하시면 아래 이메일로 편하게 연락해 주세요.</p>
+              <p>서비스 이용 문의, 오류 신고, 제휴 및 개인정보 관련 안내가 필요하시면 아래 이메일 또는 고객 지원 페이지를 이용해 주세요.</p>
             </div>
 
             <div>
@@ -963,7 +1152,10 @@
                 <span class="contact-email-text" id="supportEmail">marulab2421@gmail.com</span>
                 <button type="button" id="copyEmailBtn" class="copy-btn" aria-label="이메일 주소 복사">복사</button>
               </div>
-              <a href="mailto:marulab2421@gmail.com" class="btn-primary contact-send-btn">이메일 보내기</a>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                <a href="mailto:marulab2421@gmail.com" class="btn-primary contact-send-btn">이메일 보내기</a>
+                <a href="./support.html" class="btn-secondary contact-send-btn">고객 지원</a>
+              </div>
             </div>
           </div>
         </div>
@@ -973,6 +1165,13 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
+      <nav class="footer-links" aria-label="정책 및 지원 링크">
+        <a href="./games/seesaw-grid/">시소 그리드 소개</a>
+        <a href="./games/seesaw-grid/privacy.html">시소 그리드 개인정보처리방침</a>
+        <a href="./privacy-policy.html">개인정보처리방침 목록</a>
+        <a href="./support.html">고객 지원 및 오류 신고</a>
+        <a href="./data-deletion.html">개인정보 및 데이터 삭제 안내</a>
+      </nav>
       <div class="footer-left">
         <span class="footer-brand">Pixel<span class="brand-accent">nut</span></span>
         <span class="footer-copy">© 2026 Pixelnut (픽셀너트). All rights reserved.</span>

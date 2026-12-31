@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시소 그리드 (Seesaw Grid) | 픽셀너트 (PIXELNUT)</title>
+  <meta name="description" content="5×5 칸에 숫자를 놓아 합이 10이 되는 줄을 지우는 균형 퍼즐 게임, 시소 그리드(Seesaw Grid) 공식 소개 및 운영 정책 안내.">
+  <meta name="theme-color" content="#FAFBFD">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="시소 그리드 (Seesaw Grid) | 픽셀너트">
+  <meta property="og:description" content="숫자를 놓고 합이 10이 되는 줄을 지우세요. 시소의 균형을 지키며 별 600개에 도전하는 오프라인 지원 숫자 퍼즐.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312161F'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23FFFFFF'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%233B82F6'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%2393C5FD'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%231B64DA'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../" class="brand" aria-label="픽셀너트 홈">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#12161F"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#FFFFFF"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#4F8DF5"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#A9C8FF"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#1B64DA"/>
+        </svg>
+        <span>Pixel<span class="brand-accent">nut</span></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../../" class="nav-link">스튜디오 홈</a>
+        <a href="./" class="nav-link active">시소 그리드</a>
+        <a href="./privacy.html" class="nav-link">개인정보처리방침</a>
+        <a href="../../support.html" class="nav-cta">고객 지원</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../">홈</a>
+        <span>/</span>
+        <a href="../../#games">게임</a>
+        <span>/</span>
+        <span>시소 그리드</span>
+      </nav>
+
+      <div class="game-hero-layout">
+        <img class="game-icon-lg" src="../../assets/seesaw-grid-icon.png" alt="시소 그리드 앱 아이콘" width="96" height="96">
+        <div>
+          <span class="eyebrow">Android Puzzle Game · PIXELNUT</span>
+          <h1>시소 그리드 (Seesaw Grid)</h1>
+          <p class="page-lead">
+            숫자를 놓고 합이 10이 되는 줄을 지우세요. 5×5 보드 위에서 시소의 균형을 지키며 연쇄 폭발과 별 600개에 도전하는 숫자 균형 퍼즐 게임입니다.
+          </p>
+          <div class="meta-chips">
+            <span class="chip chip-accent">무료 다운로드</span>
+            <span class="chip">인앱결제 없음</span>
+            <span class="chip">오프라인 플레이 지원</span>
+            <span class="chip">패키지 ID: game.seesaw.grid</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top: 22px;">
+        <a href="./privacy.html" class="btn-primary">개인정보처리방침 보기</a>
+        <a href="../../support.html" class="btn-secondary">고객 지원 및 오류 신고</a>
+        <a href="../../data-deletion.html" class="btn-secondary">데이터 삭제 안내</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="page-body">
+    <div class="container">
+      <!-- Game Overview -->
+      <section class="section-block">
+        <div class="card">
+          <span class="eyebrow">About the Game</span>
+          <h2 style="font-size: 1.24rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 10px;">단순한 규칙, 깊어지는 균형 전략</h2>
+          <p style="color: var(--ink-secondary); margin-bottom: 12px;">
+            다음 숫자가 6이라면 왼쪽에 놓아 4와 함께 지울까요, 아니면 오른쪽에 놓아 기울어진 시소의 균형을 되찾을까요?
+            <strong>시소 그리드</strong>는 5×5 칸에 숫자를 배치해 가로 또는 세로 한 줄의 합을 정확히 <strong>10</strong>으로 맞추거나,
+            같은 숫자 세 개 이상을 상하좌우로 연결해 블록을 지우는 전략 퍼즐입니다. 블록이 사라진 자리에서 또 다른 조합이 완성되면 시원한 연쇄 폭발이 이어집니다.
+          </p>
+          <p style="color: var(--ink-secondary);">
+            플레이하며 모은 코인으로 블록과 보드 테마를 꾸밀 수 있으며, 배경음악 5곡과 효과음 음량을 따로 조절할 수 있습니다.
+            네 가지 게임 모드는 모두 인터넷 연결 없이 오프라인으로 즐길 수 있습니다.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4 Game Modes -->
+      <section class="section-block">
+        <span class="eyebrow">Game Modes</span>
+        <h2 style="font-size: 1.24rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px;">4가지 플레이 모드</h2>
+        <div class="grid-4">
+          <article class="step-card">
+            <span class="step-badge">MODE 01</span>
+            <h3>클래식</h3>
+            <p>시소의 기울기를 살피며 균형을 유지하고 최고 점수 기록에 도전하는 핵심 모드입니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">MODE 02</span>
+            <h3>힐링</h3>
+            <p>시간 압박이나 순위 경쟁 없이 여유롭게 퍼즐을 풀고 가득 찬 보드를 정리할 수 있습니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">MODE 03</span>
+            <h3>100턴 챌린지</h3>
+            <p>제한된 100턴 동안 다음 숫자와 보관 기능을 활용해 한 수씩 정교하게 고득점을 설계합니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">MODE 04</span>
+            <h3>스테이지</h3>
+            <p>10개 챕터, 200개 스테이지에서 목표를 달성하고 최대 600개의 별을 모으는 도전 모드입니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Operational Policy -->
+      <section class="section-block">
+        <div class="grid-2">
+          <div class="card">
+            <span class="eyebrow">Service Policy</span>
+            <h2 style="font-size: 1.15rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 14px;">운영 정책 및 앱 정보</h2>
+            <dl class="info-dl">
+              <div class="info-row">
+                <dt>개발사</dt>
+                <dd>픽셀너트 (PIXELNUT)</dd>
+              </div>
+              <div class="info-row">
+                <dt>게임명</dt>
+                <dd>시소 그리드 (Seesaw Grid)</dd>
+              </div>
+              <div class="info-row">
+                <dt>패키지 ID</dt>
+                <dd>game.seesaw.grid</dd>
+              </div>
+              <div class="info-row">
+                <dt>가격 및 결제</dt>
+                <dd>무료 다운로드 · 인앱결제 없음</dd>
+              </div>
+              <div class="info-row">
+                <dt>랭킹 시스템</dt>
+                <dd>Google Play Games Services (별도 자체 랭킹 서버 없음)</dd>
+              </div>
+              <div class="info-row">
+                <dt>광고 정책</dt>
+                <dd>Google AdMob 전면 광고만 사용 (5판 완료 및 최소 10분 간격 조건 충족 시 표시 · 보상형/배너/앱 실행 광고 없음)</dd>
+              </div>
+              <div class="info-row">
+                <dt>저장 및 오프라인</dt>
+                <dd>오프라인 플레이 지원 · 기본 기기 저장 및 수동 JSON 백업/복원</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card-subtle" style="display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+            <div>
+              <span class="eyebrow">Support &amp; Privacy</span>
+              <h2 style="font-size: 1.15rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 10px;">관련 공식 문서 및 지원</h2>
+              <p style="font-size: 0.9rem; color: var(--ink-secondary); margin-bottom: 16px;">
+                시소 그리드의 개인정보 처리 기준, 데이터 삭제 방법, 오류 신고 절차는 아래 공식 페이지에서 로그인 없이 언제든 확인하실 수 있습니다.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 10px;">
+                <a href="./privacy.html" class="btn-secondary" style="justify-content: space-between;">
+                  <span>시소 그리드 개인정보처리방침</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="../../data-deletion.html" class="btn-secondary" style="justify-content: space-between;">
+                  <span>개인정보 및 데이터 삭제 안내</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="../../support.html" class="btn-secondary" style="justify-content: space-between;">
+                  <span>고객 지원 및 오류 신고</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <p style="font-size: 0.82rem; color: var(--ink-muted);">
+              고객지원 이메일: <a href="mailto:marulab2421@gmail.com" style="color: var(--accent); font-weight: 600;">marulab2421@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <span class="footer-brand">Pixel<span class="brand-accent">nut</span></span>
+        <nav class="footer-links" aria-label="푸터 링크">
+          <a href="../../">스튜디오 홈</a>
+          <a href="./">시소 그리드</a>
+          <a href="./privacy.html">시소 그리드 개인정보처리방침</a>
+          <a href="../../privacy-policy.html">개인정보처리방침 목록</a>
+          <a href="../../support.html">고객 지원</a>
+          <a href="../../data-deletion.html">데이터 삭제 안내</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Pixelnut (픽셀너트). All rights reserved.</span>
+        <span>사업자등록번호 493-14-02769 · 대표 차정민 · <a href="mailto:marulab2421@gmail.com">marulab2421@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
